@@ -1,0 +1,116 @@
+.chatnow-container {
+  max-width: 700px;
+  margin: 100px auto 40px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  height: 80vh;
+  border: 2px solid #000;
+  border-radius: 12px;
+  background-color: #f9f9f9;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.chatnow-title {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+  text-align: center;
+  color: #1f2937;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.chatnow-title span {
+  font-size: 2.5rem;
+}
+
+.chatnow-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 15px;
+  border: 2px solid #000; /* Black border around chat area */
+  border-radius: 10px;
+  background-color: #fff;
+  margin-bottom: 15px;
+}
+
+.chatnow-message {
+  display: flex;
+  align-items: flex-end;
+  margin-bottom: 12px;
+}
+
+.chatnow-message.user {
+  flex-direction: row-reverse;
+}
+
+.chatnow-message.ai {
+  flex-direction: row;
+}
+
+.chatnow-avatar {
+  font-size: 1.8rem;
+  margin: 0 10px;
+}
+
+.chatnow-bubble {
+  max-width: 70%;
+  padding: 12px 15px;
+  background-color: #e0f2fe;
+  border-radius: 15px;
+  position: relative;
+  word-wrap: break-word;
+  border: 1px solid #ccc;
+}
+
+.chatnow-message.user .chatnow-bubble {
+  background-color: #dbeafe;
+  border-bottom-right-radius: 0;
+}
+
+.chatnow-message.ai .chatnow-bubble {
+  background-color: #f3f4f6;
+  border-bottom-left-radius: 0;
+}
+
+.chatnow-text {
+  font-size: 1rem;
+}
+
+.chatnow-time {
+  font-size: 0.75rem;
+  text-align: right;
+  margin-top: 5px;
+  color: #6b7280;
+}
+
+.chatnow-input-section {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.chatnow-input-section input {
+  flex: 1;
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 2px solid #000;
+}
+
+.chatnow-input-section button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.chatnow-input-section button:hover {
+  background-color: #2563eb;
+}

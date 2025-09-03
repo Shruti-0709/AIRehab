@@ -1,0 +1,39 @@
+.home-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px;
+  min-height: 80vh;
+}
+
+.home-left {
+  flex: 1;
+}
+
+.typewriter-text {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.get-started-btn {
+  background-color: #ef4444;
+  color: white;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.home-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.brain-img {
+  max-width: 400px;
+  height: auto;
+}
